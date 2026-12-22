@@ -10,7 +10,7 @@ python3 -m http.server 8080 --bind 127.0.0.1
 
 Then open `http://127.0.0.1:8080`.
 
-- `index.html` — portfolio, a numbered ledger of eleven projects
+- `index.html` — introduction, recent industry work, and a numbered ledger of eleven projects
 - `experience.html` — roles
 - `education.html` — degrees, credential, and athletics
 - `about.html` — short bio and skills
@@ -20,6 +20,7 @@ Then open `http://127.0.0.1:8080`.
 - `styles.css` — shared type, case-study layout, and print styles
 - `script.js` — kept for older gallery behavior; the ledger home does not depend on it
 - `assets/projects/` — selected original CAD renders, experiment plots, screenshots, and simulation recordings
+- `assets/projects/thumbs/` — small WebP previews of those images for the homepage ledger
 - `fonts/` — self-hosted SIL Open Font License webfonts (Geist and Instrument Serif)
 - `Aevar-Oefjoerd-Resume.pdf` — resume
 - `docs/content-sources.md` — source references and limits on project claims
