@@ -106,7 +106,7 @@ body{
 }
 .ledger>li,.entry{
   display:grid;
-  grid-template-columns:210px minmax(0,1fr) 128px;
+  grid-template-columns:210px minmax(0,1fr) 220px;
   gap:28px;
   align-items:center;
   padding:22px 0;
@@ -146,8 +146,8 @@ body{
   color:var(--ink)
 }
 .ledger img,.thumb{
-  width:128px;
-  height:84px;
+  width:220px;
+  height:150px;
   object-fit:contain;
   background:#f5f7fb;
   border:1px solid var(--rule);
@@ -195,7 +195,102 @@ body{
 em{
   color:var(--blue)
 }
+.intro{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(0,300px);
+  gap:56px;
+  align-items:center;
+  padding-bottom:40px
+}
+.intro h1{
+  max-width:17em;
+  font-size:clamp(38px,4vw,56px);
+  letter-spacing:-.02em;
+  line-height:1.04
+}
+.intro p{
+  max-width:60ch;
+  margin-top:22px;
+  font-size:18px
+}
+.intro .intro-note{
+  margin-top:14px;
+  color:var(--muted);
+  font-size:16px
+}
+.intro .intro-links{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:16px 28px;
+  margin-top:28px;
+  font-size:16px
+}
+.intro-links .button-primary:hover{
+  background:var(--ink)
+}
+.intro figure img{
+  width:100%
+}
+.industry{
+  padding:28px 0 36px;
+  border-top:1px solid var(--rule)
+}
+.industry>h2,.list-title{
+  font-size:36px;
+  letter-spacing:-.02em
+}
+.industry ul{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:36px;
+  margin:20px 0 24px;
+  padding:0;
+  list-style:none
+}
+.industry h3{
+  margin-bottom:6px;
+  font-family:var(--sans);
+  font-size:16px;
+  font-weight:600
+}
+.list-title{
+  margin-top:20px
+}
+.list-title+.ledger{
+  margin-top:20px
+}
+.ledger+.list-title{
+  margin-top:56px
+}
+@media(max-width:1100px){
+  .intro{
+    grid-template-columns:minmax(0,1fr) 200px;
+    gap:32px
+  }
+  .industry ul{
+    grid-template-columns:1fr;
+    gap:18px
+  }
+  .ledger>li,.entry{
+    grid-template-columns:150px minmax(0,1fr) 160px
+  }
+  .ledger>li.prose-row,.entry.stack{
+    grid-template-columns:150px minmax(0,1fr)
+  }
+  .ledger img,.thumb{
+    width:160px;
+    height:110px
+  }
+}
 @media(max-width:860px){
+  .intro{
+    grid-template-columns:1fr;
+    gap:32px
+  }
+  .intro figure{
+    max-width:300px
+  }
   .shell{
     display:block
   }
@@ -227,7 +322,7 @@ em{
   }
   .ledger img,.thumb{
     width:100%;
-    height:160px
+    height:190px
   }
 }
 @media print{
